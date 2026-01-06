@@ -26,6 +26,15 @@ body {
   color: #333;
 }
 
+/* Ajuste para navegação suave */
+html {
+  scroll-behavior: smooth;
+}
+
+#sobre-titulo, #produtos-titulo, #localizacao-titulo {
+  scroll-margin-top: 150px;
+}
+
 .conteiner {
   max-width: 1300px;
   margin: 0 auto;

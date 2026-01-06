@@ -16,16 +16,4 @@ voltarTopo.addEventListener('click', () => {
   });
 });
 
-// Scroll suave para links de navegação
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function (e) {
-    e.preventDefault();
-    const target = document.querySelector(this.getAttribute('href'));
-    if (target) {
-      target.scrollIntoView({
-        behavior: 'smooth',
-        block: 'start'
-      });
-    }
-  });
-});
+// Links de navegação funcionam automaticamente com CSS scroll-margin-top
